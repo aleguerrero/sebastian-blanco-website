@@ -56,3 +56,10 @@
 .diary-picture-img {
   width: 100%;
 }
+
+@media screen and (max-width: 768px) {
+  .diary-container-block {
+    width: 70%;
+  }
+}
+
